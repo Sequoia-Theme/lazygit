@@ -1,0 +1,26 @@
+# Sequoia Sequoia Moonlight Dark
+theme:
+  activeBorderColor:
+    - "#ffbb88"
+    - bold
+  inactiveBorderColor:
+    - "#c58fff"
+  searchingActiveBorderColor:
+    - "#f58ee0"
+    - bold
+  optionsTextColor:
+    - "#575861"
+  selectedLineBgColor:
+    - "#817c9c26"
+  cherryPickedCommitFgColor:
+    - "#575861"
+  cherryPickedCommitBgColor:
+    - "#f58ee0"
+  markedBaseCommitFgColor:
+    - "#f58ee0"
+  markedBaseCommitBgColor:
+    - "#c58fff"
+  unstagedChangesColor:
+    - "#575861"
+  defaultFgColor:
+    - "#868690"

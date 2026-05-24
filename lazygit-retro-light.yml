@@ -1,0 +1,26 @@
+# Sequoia Sequoia Retro Light
+theme:
+  activeBorderColor:
+    - "#8a6539"
+    - bold
+  inactiveBorderColor:
+    - "#456a82"
+  searchingActiveBorderColor:
+    - "#5f7982"
+    - bold
+  optionsTextColor:
+    - "#42434e"
+  selectedLineBgColor:
+    - "#817c9c38"
+  cherryPickedCommitFgColor:
+    - "#42434e"
+  cherryPickedCommitBgColor:
+    - "#5f7982"
+  markedBaseCommitFgColor:
+    - "#5f7982"
+  markedBaseCommitBgColor:
+    - "#456a82"
+  unstagedChangesColor:
+    - "#42434e"
+  defaultFgColor:
+    - "#282930"

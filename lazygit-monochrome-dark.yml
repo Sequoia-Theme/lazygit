@@ -1,0 +1,26 @@
+# Sequoia Sequoia Monochrome Dark
+theme:
+  activeBorderColor:
+    - "#b6bac8"
+    - bold
+  inactiveBorderColor:
+    - "#7c829d"
+  searchingActiveBorderColor:
+    - "#999eb2"
+    - bold
+  optionsTextColor:
+    - "#575861"
+  selectedLineBgColor:
+    - "#817c9c26"
+  cherryPickedCommitFgColor:
+    - "#575861"
+  cherryPickedCommitBgColor:
+    - "#999eb2"
+  markedBaseCommitFgColor:
+    - "#999eb2"
+  markedBaseCommitBgColor:
+    - "#7c829d"
+  unstagedChangesColor:
+    - "#575861"
+  defaultFgColor:
+    - "#868690"
